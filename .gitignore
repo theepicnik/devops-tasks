@@ -1,0 +1,19 @@
+# Local .terraform directories (anywhere in the repo)
+**/.terraform/
+.terraform/
+
+# Terraform state files (may contain sensitive data & local state)
+*.tfstate
+*.tfstate.*
+*.terraform.lock.*
+
+# Crash logs and sensitive variable files
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+__MACOSX/
